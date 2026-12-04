@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Developer-Resources](https://github.com/MarshMeadow/Developer-Resources)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Developer-Resources
 
 APIs, icons, fonts, UI kits, CSS libraries, hosting, and databases.
